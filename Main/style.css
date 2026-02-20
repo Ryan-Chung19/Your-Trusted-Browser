@@ -1,0 +1,131 @@
+/* Global reset-ish */
+* {
+    box-sizing: border-box;
+  }
+  
+  html, body {
+    width: 100%;
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #1e1e1e;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  /* Fake browser frame */
+  .browser {
+    width: 100vw;
+    height: 100vh;
+    background: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Top bar */
+  .top-bar {
+    background: #e0e0e0;
+    padding: 8px 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid #bbb;
+  }
+  
+  /* Address bar */
+  .address-bar {
+    width: 70%;
+    max-width: 900px;
+    background: white;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 14px;
+    text-align: left;
+    color: #333;
+  }
+  
+  /* Main content area */
+  .content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+  }
+  
+  /* Fake search page */
+  .search-page {
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+  }
+  
+  /* Logo / title */
+  .search-page h1 {
+    font-size: 48px;
+    margin-bottom: 24px;
+    font-weight: 600;
+    letter-spacing: -1px;
+  }
+  
+  /* Search input */
+  .search-input {
+    width: 100%;
+    padding: 14px;
+    font-size: 18px;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+    outline: none;
+  }
+  
+  .search-input:focus {
+    border-color: #888;
+  }
+  
+  /* Hint text */
+  .hint {
+    margin-top: 12px;
+    font-size: 12px;
+    color: #666;
+  }
+
+  .results-page-1{
+    width: 100%;
+    max-width: 700px;
+  }
+
+  .results-page-1 h2{
+    margin-bottom: 20px;
+  }
+
+  .result-item {
+    margin-bottom: 18px;
+  }
+
+  .result-title {
+    color: #1a0dab;
+    font-size: 18px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  .result-title:hover {
+    text-decoration: underline;
+  }
+
+  /* .resultUrl */
+
+  /* .results-list-1 {
+    
+  } */
+
+  /* #resultsList-1{
+
+  } */
+  

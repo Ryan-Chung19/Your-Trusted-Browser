@@ -95,37 +95,37 @@
     color: #666;
   }
 
-  .results-page-1{
+  .results-page {
     width: 100%;
     max-width: 700px;
   }
-
-  .results-page-1 h2{
+  
+  .results-page h2 {
     margin-bottom: 20px;
   }
-
+  
   .result-item {
     margin-bottom: 18px;
   }
-
+  
   .result-title {
     color: #1a0dab;
     font-size: 18px;
     cursor: pointer;
     text-decoration: none;
   }
-
+  
   .result-title:hover {
     text-decoration: underline;
   }
-
-  /* .resultUrl */
-
-  /* .results-list-1 {
-    
-  } */
-
-  /* #resultsList-1{
-
-  } */
+  
+  .result-url {
+    font-size: 14px;
+    color: #006621;
+  }
+  
+  .result-desc {
+    font-size: 14px;
+    color: #444;
+  }
   
